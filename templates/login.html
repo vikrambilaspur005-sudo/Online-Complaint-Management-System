@@ -1,0 +1,20 @@
+{% extends "layout.html" %}
+{% block content %}
+<section class="form-card">
+    <div class="form-icon">🔐</div>
+    <h2>Welcome Back</h2>
+    <p class="muted">Login to continue</p>
+
+    <form method="post">
+        <label>Email</label>
+        <input type="email" name="email" required>
+
+        <label>Password</label>
+        <input type="password" name="password" required>
+
+        <button class="full">Login</button>
+    </form>
+
+    <p>New here? <a href="/register">Create an account</a></p>
+</section>
+{% endblock %}
